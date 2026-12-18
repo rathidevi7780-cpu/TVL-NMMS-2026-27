@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)file:///C:/Users/Lenovo/Downloads/class9_maths_practice_test%20(1).html -->
+<html lang="ta"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 ஆம் வகுப்பு கணிதம் | பயிற்சி &amp; தேர்வு | ஜவஹர் அரசு உயர்நிலைப்பள்ளி</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans Tamil","Latha","Nirmala UI",system-ui,sans-serif;color:#111827;line-height:1.6;min-height:100vh;overflow-x:hidden;
+ background:linear-gradient(135deg,#1e1b4b,#4c1d95,#0f766e,#1d4ed8);background-size:400% 400%;animation:bg 18s ease infinite}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.wrap{position:relative;z-index:1;max-width:860px;margin:auto;padding:14px 14px 40px}
+.top{display:flex;justify-content:flex-end;gap:8px}
+.top button{background:#ffffff26;color:#fff;border:1px solid #ffffff55;backdrop-filter:blur(6px);font-weight:600}
+.top button.on{background:#fbbf24;color:#1f1147;border-color:#fbbf24}
+header{text-align:center;color:#fff;padding:10px 0 4px}
+.crest{font-size:3rem;filter:drop-shadow(0 0 14px #fde68a);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.sch{font-size:clamp(1.7rem,6.5vw,3rem);font-weight:800;line-height:1.35;margin:4px 0 0;
+ background:linear-gradient(90deg,#fde68a,#fff,#f9a8d4,#a5f3fc,#fde68a);background-size:300% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+ animation:shine 5s linear infinite,glow 2.4s ease-in-out infinite alternate}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes glow{from{filter:drop-shadow(0 0 4px #fde68a) drop-shadow(0 0 10px #f472b6aa)}to{filter:drop-shadow(0 0 12px #fff) drop-shadow(0 0 26px #38bdf8)}}
+.town{display:inline-block;margin-top:6px;padding:4px 18px;border-radius:30px;background:#ffffff22;border:1px solid #ffffff66;font-weight:700;letter-spacing:.5px;text-shadow:0 0 12px #fde68a}
+.sub{opacity:.85;font-size:.85rem;margin-top:4px}
+.ribbon{margin:16px auto 4px;padding:10px 18px;border-radius:16px;background:linear-gradient(90deg,#f59e0b,#ef4444,#ec4899);color:#fff;font-weight:800;font-size:1.15rem;display:inline-block;box-shadow:0 8px 24px #0006}
+header.mini{padding:2px 0}
+header.mini .crest{display:none}
+header.mini .sch{font-size:1.1rem;display:inline-block}
+header.mini .town,header.mini .sub,header.mini .ribbon{display:none}
+.card{background:#fff;border-radius:20px;padding:18px;margin:12px 0;box-shadow:0 10px 30px #0005;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:9px 16px;background:#e0e7ff;color:#1e1b4b;transition:transform .15s,box-shadow .15s}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 4px 12px #0003}
+button.main{background:linear-gradient(135deg,#f59e0b,#f97316);color:#111;font-weight:800}
+button:disabled{cursor:default;opacity:.95}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.mode{display:block;width:100%;text-align:center;padding:clamp(14px,3.5vw,26px) clamp(6px,2vw,14px);border-radius:22px;color:#fff;box-shadow:0 12px 28px #0006}
+.mode b{display:block;font-size:clamp(1rem,3.8vw,1.45rem);margin:6px 0 2px}
+.mode small{display:block;opacity:.92;font-size:clamp(.72rem,2.5vw,.92rem)}
+.mode .ic{font-size:clamp(2rem,7vw,2.8rem)}
+.mode.p{background:linear-gradient(135deg,#10b981,#0891b2)}
+.mode.t{grid-column:1/-1;background:linear-gradient(135deg,#1e3a8a,#7c3aed);cursor:default;border:2px solid #fde68a88}
+.mode.t .nm{font-size:clamp(1.2rem,4.5vw,1.6rem);font-weight:800;margin-top:6px;background:linear-gradient(90deg,#fde68a,#fff,#f9a8d4,#fde68a);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 5s linear infinite,glow 2.4s ease-in-out infinite alternate}
+.mode.e{background:linear-gradient(135deg,#f43f5e,#a855f7)}
+.mode:hover:not(:disabled){transform:translateY(-5px) scale(1.02)}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stats span{background:#ffffff22;color:#fff;border-radius:30px;padding:5px 14px;font-weight:600;border:1px solid #ffffff44}
+h2.t{margin:0 0 4px;font-size:1.25rem}
+.hint{color:#4b5563;font-size:.9rem;margin:0 0 10px}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.chb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:2px solid #c7d2fe;background:#f8fafc;padding:11px 13px;border-radius:14px}
+.chb .n{flex:none;width:34px;height:34px;border-radius:50%;background:#6366f1;color:#fff;display:grid;place-items:center;font-weight:800}
+.chb small{display:block;color:#6b7280}
+.chb .tick{margin-left:auto;font-size:1.3rem;opacity:0}
+.chb.sel{background:#ecfdf5;border-color:#10b981}
+.chb.sel .n{background:#10b981}
+.chb.sel .tick{opacity:1}
+.bar{height:10px;background:#e5e7eb;border-radius:9px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#06b6d4,#10b981);transition:width .3s}
+.info{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;font-size:.9rem;color:#374151}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.8rem;font-weight:700;color:#fff}
+.badge.p{background:#10b981}.badge.e{background:#e11d48}
+.opt{display:block;width:100%;text-align:left;margin:9px 0;border:2px solid #c7d2fe;background:#f8fafc;padding:10px 14px}
+.opt.right{background:#dcfce7;border-color:#16a34a}
+.opt.wrong{background:#fee2e2;border-color:#dc2626}
+.opt.sel{background:#e0e7ff;border-color:#4f46e5;font-weight:700}
+.fb{min-height:28px;font-weight:700;margin:6px 0}
+.fb.ok{color:#15803d}.fb.no{color:#b91c1c}
+.q{font-size:1.08rem}
+.pal{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.pal button{width:36px;height:34px;padding:0;font-size:.8rem;border-radius:8px}
+.pal button.cur{outline:3px solid #f59e0b}
+.pal button.ok{background:#bbf7d0}.pal button.bad{background:#fecaca}.pal button.ans{background:#c7d2fe}
+details summary{cursor:pointer;font-weight:700;color:#4338ca;margin-top:10px}
+.en{color:#3730a3}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px;line-height:1.35}
+.fr>span:first-child{border-bottom:1.5px solid;padding:0 4px}
+.rt,.ol{border-top:1.5px solid;padding:0 2px}
+svg{display:block;margin:8px auto;width:100%;max-width:340px;height:auto}
+svg text{font:14px sans-serif;fill:#111}
+label{display:inline-block;margin:6px}
+.score{font-size:2.4rem;font-weight:800;margin:0}
+.rev{border-top:1px dashed #d1d5db;padding:10px 0;font-size:.95rem}
+.rev.g{border-left:5px solid #16a34a;padding-left:10px}
+.rev.b{border-left:5px solid #dc2626;padding-left:10px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.rain{position:fixed;top:-30px;font-size:1.6rem;z-index:5;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;color:#ffffffcc;font-size:.8rem;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top" id="langs"><button data-l="ta" class="on">தமிழ் வழி</button><button data-l="en">English Medium</button></div>
+<header id="hdr">
+  <div class="crest">🏫</div>
+  <h1 class="sch" id="s1" style="margin:0">9 ஆம் வகுப்பு கணிதம்</h1>
+  <div class="ribbon" id="rib">பயிற்சி &amp; தேர்வு</div>
+</header>
+<main id="app"><div class="row" style="margin-top:14px">
+   <div class="stats"><span>📚 9 பாடங்கள்</span><span>❓ 149 வினாக்கள்</span><span>🎯 ஒரு மதிப்பெண்</span></div></div>
+   <div class="modes">
+    <button class="mode p" data-m="practice"><span class="ic">✏️</span><b>பயிற்சி முறை</b><small>உடனடி விடை • மீண்டும் முயற்சி • தவறுகளிலிருந்து கற்றல்</small></button>
+    <button class="mode e" data-m="exam"><span class="ic">📝</span><b>தேர்வு முறை</b><small>நேரத்துடன் • இறுதியில் மதிப்பெண் • விடைத்திருத்தம்</small></button>
+    <div class="mode t"><span class="ic">👩‍🏫</span><div class="nm">சு. ரதிதேவி,</div><b>பட்டதாரி ஆசிரியர்</b><small>ஜவஹர் அரசு உயர்நிலைப்பள்ளி,<br>திருநெல்வேலி நகரம்</small></div>
+   </div></main>
+<footer id="foot">ஜவஹர் அரசு உயர்நிலைப்பள்ளி, திருநெல்வேலி நகரம்</footer>
+</div>
+<script>
+"use strict";
+/* Question: [number, Tamil, English, options, correct option 1-4, figure]
+   Option: "text" or ["Tamil","English"]
+   Maths: [[a|b]] fraction, √«x» root, ¯«x» recurring bar, ^{x} power, _{x} subscript */
+const CH=[];
+function chapter(ex,ta,en,q){CH.push({ex,ta,en,q});}
+const W=["எது சரி?","Which is correct?"];
+
+chapter("1.7","கண மொழி","Set Language",[
+[1,"கீழ்க்கண்டவற்றில் சரியானது எது?","Which of the following is correct?",["{7} ∈ {1,2,3,…,10}","7 ∈ {1,2,3,…,10}","7 ∉ {1,2,3,…,10}","{7} ⊈ {1,2,3,…,10}"],2],
+[2,"கணம் P = {x | x ∈ ℤ, −1 < x < 1} என்பது","The set P = {x | x ∈ ℤ, −1 < x < 1} is a",[["ஓருறுப்புக் கணம்","Singleton set"],["அடுக்குக் கணம்","Power set"],["வெற்றுக் கணம்","Null set"],["உட்கணம்","Subset"]],1],
+[3,"U = {x | x ∈ ℕ, x < 10}, A = {x | x ∈ ℕ, 2 ≤ x < 6} எனில் (A′)′ என்பது","If U = {x | x ∈ ℕ, x < 10} and A = {x | x ∈ ℕ, 2 ≤ x < 6}, then (A′)′ is",["{1, 6, 7, 8, 9}","{1, 2, 3, 4}","{2, 3, 4, 5}","{ }"],3],
+[4,"B ⊆ A எனில் n(A∩B) என்பது","If B ⊆ A, then n(A∩B) is",["n(A−B)","n(B)","n(B−A)","n(A)"],2],
+[5,"A = {x, y, z} எனில், A இன் வெற்றுக் கணமில்லாத உட்கணங்களின் எண்ணிக்கை","If A = {x, y, z}, the number of non-empty subsets of A is",["8","5","6","7"],4],
+[6,"பின்வருவனவற்றுள் சரியானது எது?","Which of the following is correct?",["∅ ⊆ {a, b}","∅ ∈ {a, b}","{a} ∈ {a, b}","a ⊆ {a, b}"],1],
+[7,"A∪B = A∩B எனில்","If A∪B = A∩B, then",["A ≠ B","A = B","A ⊂ B","B ⊂ A"],2],
+[8,"B − A = B எனில் A∩B என்பது","If B − A = B, then A∩B is",["A","B","U","∅"],4],
+[9,"படத்திலிருந்து n[P(A Δ B)] ஐக் காண்க.","From the figure, find n[P(A Δ B)].",["8","16","32","64"],3,"venn2"],
+[10,"n(A)=10, n(B)=15 எனில் A∩B இல் உள்ள குறைந்தபட்ச, அதிகபட்ச உறுப்புகளின் எண்ணிக்கை","If n(A)=10 and n(B)=15, the minimum and maximum number of elements in A∩B are",["10, 15","15, 10","10, 0","0, 10"],4],
+[11,"A = {∅}, B = P(A) எனில் A∩B ஆனது","If A = {∅} and B = P(A), then A∩B is",["{∅, {∅}}","{∅}","∅","{0}"],2],
+[12,"50 மாணவர்களில் 35 பேர் கேரம், 20 பேர் சதுரங்கம் விளையாடுபவர்கள் எனில் இரண்டையும் விளையாடுபவர்கள்","In a class of 50 students, 35 play carrom and 20 play chess. The number who play both games is",["5","30","15","10"],1],
+[13,"U = {x : x ∈ ℕ, x < 10}, A = {1,2,3,5,8}, B = {2,5,6,7,9} எனில் n[(A∪B)′] என்பது","If U = {x : x ∈ ℕ, x < 10}, A = {1,2,3,5,8} and B = {2,5,6,7,9}, then n[(A∪B)′] is",["1","2","4","8"],1],
+[14,"P, Q, R என்பன கணங்கள் எனில் P − (Q∩R) என்பது","For any sets P, Q and R, P − (Q∩R) is",["P − (Q∪R)","(P∩Q) − R","(P−Q) ∪ (P−R)","(P−Q) ∩ (P−R)"],3],
+[15,"கீழ்க்காண்பவற்றில் எது சரி?",W[1],["A − B = A∩B","A − B = B − A","(A∪B)′ = A′∪B′","(A∩B)′ = A′∪B′"],4],
+[16,"n(A∪B∪C)=100, n(A)=4x, n(B)=6x, n(C)=5x, n(A∩B)=20, n(B∩C)=15, n(A∩C)=25, n(A∩B∩C)=10 எனில் x இன் மதிப்பு","If n(A∪B∪C)=100, n(A)=4x, n(B)=6x, n(C)=5x, n(A∩B)=20, n(B∩C)=15, n(A∩C)=25 and n(A∩B∩C)=10, then x is",["10","15","25","30"],1],
+[17,"A, B, C என்பன கணங்கள் எனில் (A−B) ∩ (B−C) க்குச் சமமானது","For any sets A, B and C, (A−B) ∩ (B−C) is equal to",[["A மட்டும்","A only"],["B மட்டும்","B only"],["C மட்டும்","C only"],"∅"],4],
+[18,"J = மூன்று பக்க உருவங்களின் கணம், K = ஏதேனும் இரு பக்கங்கள் சமமான உருவங்களின் கணம், L = ஒரு செங்கோணம் உள்ள உருவங்களின் கணம் எனில் J∩K∩L என்பது","J is the set of three-sided shapes, K the set of shapes with two sides equal and L the set of shapes with a right angle. Then J∩K∩L is the set of",[["இருசமபக்க முக்கோணங்கள்","Isosceles triangles"],["சமபக்க முக்கோணங்கள்","Equilateral triangles"],["இருசமபக்கச் செங்கோண முக்கோணங்கள்","Isosceles right triangles"],["செங்கோண முக்கோணங்கள்","Right triangles"]],3],
+[19,"வென்படத்தில் நிழலிடப்பட்ட பகுதி","The shaded region in the Venn diagram is",["Z − (X∪Y)","(X∪Y) ∩ Z","Z − (X∩Y)","Z ∪ (X∩Y)"],3,"venn3"],
+[20,"ஒரு நகரில் 40% பேர் ஒரு வகைப் பழத்தை மட்டும், 35% பேர் இரு வகைகளை மட்டும், 20% பேர் மூன்றையும் விரும்புகின்றனர். மூன்றையும் விரும்பாதவர் சதவீதம்?","In a city, 40% like only one kind of fruit, 35% like only two kinds and 20% like all three. What percentage like none of the three?",["5","8","10","15"],1]
+]);
+
+chapter("2.9","மெய்யெண்கள்","Real Numbers",[
+[1,"n ஓர் இயல் எண் எனில் √«n» என்பது","If n is a natural number, then √«n» is",[["எப்போதும் இயல் எண்","always a natural number"],["எப்போதும் விகிதமுறா எண்","always irrational"],["எப்போதும் விகிதமுறு எண்","always rational"],["விகிதமுறு அல்லது விகிதமுறா எண்","either rational or irrational"]],4],
+[2,"பின்வருவனவற்றுள் எது உண்மையல்ல?","Which of the following is not true?",[["ஒவ்வொரு விகிதமுறு எண்ணும் மெய்யெண்","Every rational number is real"],["ஒவ்வொரு முழுவும் விகிதமுறு எண்","Every integer is rational"],["ஒவ்வொரு மெய்யெண்ணும் விகிதமுறா எண்","Every real number is irrational"],["ஒவ்வோர் இயல் எண்ணும் முழு எண்","Every natural number is a whole number"]],3],
+[3,"இரு விகிதமுறா எண்களின் கூடுதல் பற்றி எது உண்மை?","Which is true about the sum of two irrational numbers?",[["எப்போதும் விகிதமுறா எண்","Always irrational"],["விகிதமுறு அல்லது விகிதமுறா எண்","May be rational or irrational"],["எப்போதும் விகிதமுறு எண்","Always rational"],["எப்போதும் முழு","Always an integer"]],2],
+[4,"எது முடிவுறு தசமத் தீர்வு?","Which has a terminating decimal expansion?",["[[5|64]]","[[8|9]]","[[14|15]]","[[1|12]]"],1],
+[5,"எது விகிதமுறா எண்?","Which is an irrational number?",["√«25»","√«[[9|4]]»","[[7|11]]","π"],4],
+[6,"2 மற்றும் 2.5 க்கு இடையே உள்ள ஒரு விகிதமுறா எண்","An irrational number between 2 and 2.5 is",["√«11»","√«5»","√«2.5»","√«8»"],2],
+[7,"[[1|3]] ஐ எந்த மிகச் சிறிய விகிதமுறு எண்ணால் பெருக்கினால் ஓர் இலக்க முடிவுறு தசம விரிவு கிடைக்கும்?","By which smallest rational number should [[1|3]] be multiplied to get a terminating decimal with one decimal place?",["[[1|10]]","[[3|10]]","3","30"],2],
+[8,"[[1|7]] = 0.¯«142857» எனில் [[5|7]] இன் மதிப்பு","If [[1|7]] = 0.¯«142857», then [[5|7]] is",["0.¯«142857»","0.¯«714285»","0.¯«571428»","0.714285"],2],
+[9,"பொருந்தாததைக் காண்க.","Find the odd one out.",["√«32» × √«2»","[[√«27»|√«3»]]","√«72» × √«8»","[[√«54»|√«18»]]"],4],
+[10,"0.¯«34» + 0.3¯«4» =","0.¯«34» + 0.3¯«4» =",["0.6¯«87»","0.¯«68»","0.6¯«8»","0.68¯«7»"],1],
+[11,"எது தவறு?","Which statement is false?",[["25 இன் வர்க்கமூலம் 5 அல்லது −5","Square roots of 25 are 5 or −5"],"−√«25» = −5","√«25» = 5","√«25» = ±5"],4],
+[12,"எது விகிதமுறு எண் அல்ல?","Which is not a rational number?",["√«[[8|18]]»","[[7|3]]","√«0.01»","√«13»"],4],
+[13,"√«27» + √«12» =","√«27» + √«12» =",["√«39»","5√«6»","5√«3»","3√«5»"],3],
+[14,"√«80» = k√«5» எனில் k = ?","If √«80» = k√«5», then k = ?",["2","4","8","16"],2],
+[15,"4√«7» × 2√«3» =","4√«7» × 2√«3» =",["6√«10»","8√«21»","8√«10»","6√«21»"],2],
+[16,"[[2√«3»|3√«2»]] இன் பகுதியை விகிதப்படுத்தியபின் சுருங்கிய வடிவம்","After rationalising the denominator, [[2√«3»|3√«2»]] simplifies to",["[[√«2»|3]]","[[√«3»|2]]","[[√«6»|3]]","[[2|3]]"],3],
+[17,"(2√«5» − √«2»)^{2} இன் சுருங்கிய வடிவம்","The simplified form of (2√«5» − √«2»)^{2} is",["4√«5» + 2√«2»","22 − 4√«10»","8 − 4√«10»","2√«10» − 2"],2],
+[18,"(0.000729)^{−3/4} × (0.09)^{−3/4} =","(0.000729)^{−3/4} × (0.09)^{−3/4} =",["[[10^{3}|3^{3}]]","[[10^{5}|3^{5}]]","[[10^{2}|3^{2}]]","[[10^{6}|3^{6}]]"],4],
+[19,"√«9^{x}» = ∛(9^{2}) எனில் x =","If √«9^{x}» = ∛(9^{2}), then x =",["[[2|3]]","[[4|3]]","[[1|3]]","[[5|3]]"],2],
+[20,"செவ்வக மனையின் நீளம் 5×10^{5} மீ, அகலம் 4×10^{4} மீ எனில் பரப்பளவு","A rectangular plot has length 5×10^{5} m and breadth 4×10^{4} m. Its area is",["9×10^{1} m²","9×10^{9} m²","2×10^{10} m²","20×10^{20} m²"],3]
+]);
+
+chapter("3.15","இயற்கணிதம்","Algebra",[
+[1,"x³+6x²+kx+6 என்பது (x+2) ஆல் மீதியின்றி வகுபடும் எனில் k =","If x³+6x²+kx+6 is exactly divisible by (x+2), then k =",["−6","−7","−8","11"],4],
+[2,"2x+3=0 என்ற சமன்பாட்டின் மூலம்","The root of 2x+3=0 is",["[[1|3]]","−[[1|3]]","−[[3|2]]","−[[2|3]]"],3],
+[3,"4−3x³ என்ற பல்லுறுப்புக்கோவையின் வகை","The type of the polynomial 4−3x³ is",[["மாறிலி","Constant"],["ஒருபடி","Linear"],["இருபடி","Quadratic"],["முப்படி","Cubic"]],4],
+[4,"x^{51}+51 ஐ x+1 ஆல் வகுக்கக் கிடைக்கும் மீதி","The remainder when x^{51}+51 is divided by x+1 is",["0","1","49","50"],4],
+[5,"2x+5 இன் பூச்சியம்","The zero of 2x+5 is",["[[5|2]]","−[[5|2]]","[[2|5]]","−[[2|5]]"],2],
+[6,"p(x)=x³−x²−2, q(x)=x²−3x+1 ஆகியவற்றின் கூடுதல்","The sum of p(x)=x³−x²−2 and q(x)=x²−3x+1 is",["x³−3x−1","x³+2x²−1","x³−2x²−3x","x³−2x²+3x−1"],1],
+[7,"(y³−2)(y³+1) இன் படி","The degree of (y³−2)(y³+1) is",["9","2","3","6"],4],
+[8,"படிகளின் ஏறு வரிசை: (A) −13q^{5}+4q²+12q (B) (x²+4)(x²+9) (C) 4q^{8}−q^{6}+q² (D) −[[5|7]]y^{12}+y³+y^{5}","Ascending order of degrees: (A) −13q^{5}+4q²+12q (B) (x²+4)(x²+9) (C) 4q^{8}−q^{6}+q² (D) −[[5|7]]y^{12}+y³+y^{5}",["A,B,D,C","A,B,C,D","B,C,D,A","B,A,C,D"],4],
+[9,"p(a)=0 எனில் (x−a) என்பது p(x) இன் ஒரு","If p(a)=0, then (x−a) is a ____ of p(x)",[["வகுத்தி","divisor"],["ஈவு","quotient"],["மீதி","remainder"],["காரணி","factor"]],4],
+[10,"(2−3x) இன் பூச்சியம்","The zero of (2−3x) is",["3","2","[[2|3]]","[[3|2]]"],3],
+[11,"x−1 என்பது ____ இன் ஒரு காரணி","x−1 is a factor of",["2x−1","3x−3","4x−3","3x−4"],2],
+[12,"x−3 என்பது p(x) இன் காரணி எனில் மீதி","If x−3 is a factor of p(x), then the remainder is",["3","−3","p(3)","p(−3)"],3],
+[13,"(x+y)(x²−xy+y²) =","(x+y)(x²−xy+y²) =",["(x+y)³","(x−y)³","x³+y³","x³−y³"],3],
+[14,"(a+b−c)² =","(a+b−c)² =",["(a−b+c)²","(−a−b+c)²","(a+b+c)²","(a−b−c)²"],2],
+[15,"ax²+bx+c இன் காரணிகள் (x+5), (x−3) எனில் a, b, c","If (x+5) and (x−3) are factors of ax²+bx+c, then a, b, c are",["1, 2, 3","1, 2, 15","1, 2, −15","1, −2, 15"],3],
+[16,"முப்படிக் கோவைக்கு அதிகபட்சம் ____ நேரியக் காரணிகள் இருக்கலாம்","A cubic polynomial may have at most ____ linear factors",["1","2","3","4"],3],
+[17,"மாறிலிக் கோவையின் படி","The degree of a constant polynomial is",["3","2","1","0"],4],
+[19,"2x+3y=m க்கு x=2, y=−2 ஒரு தீர்வு எனில் m =","If x=2, y=−2 is a solution of 2x+3y=m, then m =",["2","−2","10","0"],2],
+[20,"எது நேரியச் சமன்பாடு?","Which is a linear equation?",["x+[[1|x]]=2","x(x−1)=2","3x+5=[[2|3]]","x³−x=5"],3],
+[21,"2x−y=6 இன் தீர்வு எது?","Which is a solution of 2x−y=6?",["(2, 4)","(4, 2)","(3, −1)","(0, 6)"],2],
+[22,"2x+3y=k இன் தீர்வு (2,3) எனில் k =","If (2,3) is a solution of 2x+3y=k, then k =",["12","6","0","13"],4],
+[23,"ax+by+c=0 என்ற நேரியச் சமன்பாட்டை எந்த நிபந்தனை நிறைவு செய்யாது?","Which condition does not satisfy the linear equation ax+by+c=0?",["a≠0, b=0","a=0, b≠0","a=0, b=0, c≠0","a≠0, b≠0"],3],
+[24,"எது நேரியச் சமன்பாடு அல்ல?","Which is not a linear equation?",["ax+by+c=0","0x+0y+c=0","0x+by+c=0","ax+0y+c=0"],2],
+[25,"4x+6y−1=0, 2x+ky−7=0 இணைகோடுகள் எனில் k =","If 4x+6y−1=0 and 2x+ky−7=0 are parallel lines, then k =",["3","2","4","−3"],1],
+[26,"எந்த வரைபடத்திற்குத் தீர்வு இல்லை?","Which graph of a pair of linear equations has no solution?",["(1)","(2)","(3)","(4)"],2,"lines"],
+[27,"[[a_{1}|a_{2}]] ≠ [[b_{1}|b_{2}]] எனில் அந்தச் சமன்பாடுகளுக்கு","If [[a_{1}|a_{2}]] ≠ [[b_{1}|b_{2}]], the pair of linear equations has",[["தீர்வு இல்லை","no solution"],["இரு தீர்வுகள்","two solutions"],["ஒரு தீர்வு","one solution"],["எண்ணற்ற தீர்வுகள்","infinitely many solutions"]],3],
+[28,"[[a_{1}|a_{2}]] = [[b_{1}|b_{2}]] ≠ [[c_{1}|c_{2}]] எனில் அந்தச் சமன்பாடுகளுக்கு","If [[a_{1}|a_{2}]] = [[b_{1}|b_{2}]] ≠ [[c_{1}|c_{2}]], the pair of linear equations has",[["தீர்வு இல்லை","no solution"],["இரு தீர்வுகள்","two solutions"],["ஒரு தீர்வு","one solution"],["எண்ணற்ற தீர்வுகள்","infinitely many solutions"]],1],
+[29,"இரு பகா எண்களின் மீ.பொ.வ","The GCD of two prime numbers is",["−1","0","1","2"],3],
+[30,"x^{4}−y^{4}, x²−y² இன் மீ.பொ.வ","The GCD of x^{4}−y^{4} and x²−y² is",["x^{4}−y^{4}","x²−y²","(x+y)²","(x+y)^{4}"],2]
+]);
+
+chapter("4.7","வடிவியல்","Geometry",[
+[1,"முக்கோணத்தின் வெளிக்கோணம் எந்த இரு கோணங்களின் கூடுதலுக்குச் சமம்?","An exterior angle of a triangle equals the sum of which two angles?",[["வெளிக்கோணங்கள்","Exterior angles"],["உள்ளெதிர்க் கோணங்கள்","Interior opposite angles"],["ஒன்றுவிட்ட கோணங்கள்","Alternate angles"],["உள் கோணங்கள்","Interior angles"]],2],
+[2,"நாற்கரம் ABCD இல் AB=BC, AD=DC எனில் ∠BCD","In quadrilateral ABCD, AB=BC and AD=DC. Find ∠BCD.",["150°","30°","105°","72°"],3,"kite"],
+[3,"சதுரம் ABCD இன் மூலைவிட்டங்கள் O இல் சந்திக்கின்றன. O ஐ முனையாகக் கொண்ட சர்வசம முக்கோணச் சோடிகளின் எண்ணிக்கை","The diagonals of square ABCD meet at O. The number of pairs of congruent triangles with vertex O is",["6","8","4","12"],1,"square"],
+[4,"CE ∥ DB எனில் x° இன் மதிப்பு","If CE ∥ DB, find x°.",["45°","30°","75°","85°"],4,"quad"],
+[5,"சரியான கூற்று எது?","Which statement is correct?",["△ABC ≅ △DEF","△ABC = △DEF","△ABC ≅ △FDE","△ABC ≅ △FED"],4,"twotri"],
+[6,"சாய்சதுரத்தின் மூலைவிட்டங்கள் சமமெனில் அது ஒரு","If the diagonals of a rhombus are equal, it is",[["இணைகரம், செவ்வகம் அல்ல","a parallelogram but not a rectangle"],["செவ்வகம், சதுரம் அல்ல","a rectangle but not a square"],["சதுரம்","a square"],["இணைகரம், சதுரம் அல்ல","a parallelogram but not a square"]],3],
+[7,"நாற்கரம் ABCD இல் ∠A, ∠B இன் இருசமவெட்டிகள் O இல் சந்தித்தால் ∠AOB =","In quadrilateral ABCD, the bisectors of ∠A and ∠B meet at O. Then ∠AOB =",["∠C+∠D","[[1|2]](∠C+∠D)","[[1|2]]∠C+[[1|3]]∠D","[[1|3]]∠C+[[1|2]]∠D"],2],
+[8,"இணைகரத்தின் உள் கோணங்கள் 90° எனில் அது ஒரு","A parallelogram whose interior angles are 90° is a",[["சாய்சதுரம்","rhombus"],["செவ்வகம்","rectangle"],["சரிவகம்","trapezium"],["பட்டம்","kite"]],2],
+[9,"எந்தக் கூற்று சரியானது?","Which statement is correct?",[["இணைகரத்தின் எதிர்க் கோணங்கள் சமமல்ல","Opposite angles of a parallelogram are unequal"],["அடுத்துள்ள கோணங்கள் நிரப்பிகள்","Adjacent angles are complementary"],["மூலைவிட்டங்கள் எப்பொழுதும் சமம்","Diagonals are always equal"],["இரு சோடி எதிர்ப்பக்கங்களும் எப்பொழுதும் சமம்","Both pairs of opposite sides are always equal"]],4],
+[10,"முக்கோணத்தின் கோணங்கள் (3x−40)°, (x+20)°, (2x−10)° எனில் x","The angles of a triangle are (3x−40)°, (x+20)° and (2x−10)°. Find x.",["40°","35°","50°","45°"],2],
+[11,"O மையமுள்ள வட்டத்தில் PQ, RS சம நாண்கள். ∠POQ=70° எனில் ∠ORS =","PQ and RS are equal chords of a circle with centre O. If ∠POQ=70°, then ∠ORS =",["60°","70°","55°","80°"],3],
+[12,"ஆரம் 25 செமீ உள்ள வட்டத்தின் மையத்திலிருந்து 15 செமீ தொலைவில் உள்ள நாணின் நீளம்","The length of a chord 15 cm from the centre of a circle of radius 25 cm is",["25 cm","20 cm","40 cm","18 cm"],3],
+[13,"வட்டமையம் O, ∠ACB=40° எனில் ∠AOB =","O is the centre and ∠ACB=40°. Then ∠AOB =",["80°","85°","70°","65°"],1,"central"],
+[14,"வட்ட நாற்கரம் ABCD இல் ∠A=4x, ∠C=2x எனில் x","In cyclic quadrilateral ABCD, ∠A=4x and ∠C=2x. Find x.",["30°","20°","15°","25°"],1],
+[15,"O மையம், AB விட்டம், நாண் CD ஐ E இல் இருசமக்கூறிடுகிறது. CE=ED=8 செமீ, EB=4 செமீ எனில் ஆரம்","Diameter AB bisects chord CD at E. CE=ED=8 cm and EB=4 cm. The radius is",["8 cm","4 cm","6 cm","10 cm"],4,"chord"],
+[16,"PQRS, PTVS வட்ட நாற்கரங்கள். ∠QRS=100° எனில் ∠TVS =","PQRS and PTVS are cyclic quadrilaterals. If ∠QRS=100°, then ∠TVS =",["80°","100°","70°","90°"],2,"circles"],
+[17,"வட்ட நாற்கரத்தின் ஒரு கோணம் 75° எனில் எதிர்க் கோணம்","One angle of a cyclic quadrilateral is 75°. The opposite angle is",["100°","105°","85°","90°"],2],
+[18,"வட்ட நாற்கரம் ABCD இல் DC, E வரை நீட்டப்பட்டுள்ளது; CF ∥ AB. ∠ADC=80°, ∠ECF=20° எனில் ∠BAD =","In cyclic quadrilateral ABCD, DC is produced to E and CF ∥ AB. If ∠ADC=80° and ∠ECF=20°, then ∠BAD =",["100°","20°","120°","110°"],3,"cyclic"],
+[19,"AD விட்டம், AB நாண். AD=30 செமீ, AB=24 செமீ எனில் மையத்திலிருந்து AB இன் தொலைவு","AD is a diameter and AB a chord. If AD=30 cm and AB=24 cm, the distance of AB from the centre is",["10 cm","9 cm","8 cm","6 cm"],2],
+[20,"OP=17 செமீ, PQ=30 செமீ, OS ⟂ PQ எனில் RS","OP=17 cm, PQ=30 cm and OS ⟂ PQ. Find RS.",["10 cm","6 cm","7 cm","9 cm"],4,"sag"]
+]);
+
+chapter("5.6","ஆயத்தொலை வடிவியல்","Coordinate Geometry",[
+[1,"ஒரு புள்ளியின் y-அச்சுத் தொலைவு பூச்சியம் எனில் அது எப்பொழுதும் அமைவது","If the y-coordinate of a point is zero, the point always lies",[["முதல் காற்பகுதியில்","in quadrant I"],["இரண்டாம் காற்பகுதியில்","in quadrant II"],["x-அச்சின் மீது","on the x-axis"],["y-அச்சின் மீது","on the y-axis"]],3],
+[2,"(−5, 2), (2, −5) என்ற புள்ளிகள் அமைவது","The points (−5, 2) and (2, −5) lie",[["ஒரே காற்பகுதியில்","in the same quadrant"],["முறையே II, III இல்","in II and III respectively"],["முறையே II, IV இல்","in II and IV respectively"],["முறையே IV, II இல்","in IV and II respectively"]],3],
+[3,"O(0,0), A(3,−4), B(3,4), C(0,4) ஐ OA, AB, BC, CO என இணைத்தால் கிடைக்கும் உருவம்","Joining O(0,0), A(3,−4), B(3,4), C(0,4) as OA, AB, BC, CO gives a",[["சதுரம்","square"],["செவ்வகம்","rectangle"],["சரிவகம்","trapezium"],["சாய்சதுரம்","rhombus"]],3],
+[4,"P(−1,1), Q(3,−4), R(1,−1), S(−2,−3), T(−4,4) இல் நான்காம் காற்பகுதியில் அமைபவை","Of P(−1,1), Q(3,−4), R(1,−1), S(−2,−3), T(−4,4), those in quadrant IV are",[["P, T","P and T"],["Q, R","Q and R"],["R, S","R and S"],["P, Q","P and Q"]],2],
+[5,"y-அச்சுத் தொலைவு 4 உடைய, y-அச்சில் அமையும் புள்ளி","The point on the y-axis with y-coordinate 4 is",["(4, 0)","(0, 4)","(1, 4)","(4, 2)"],2],
+[6,"(2,3), (1,4) இடையே உள்ள தொலைவு","The distance between (2,3) and (1,4) is",["2","√«56»","√«10»","√«2»"],4],
+[7,"A(2,0), B(−6,0), C(3, a−3) x-அச்சின் மீது அமைந்தால் a","If A(2,0), B(−6,0), C(3, a−3) lie on the x-axis, then a =",["0","2","3","−6"],3],
+[8,"(x+2, 4) = (5, y−2) எனில் (x, y)","If (x+2, 4) = (5, y−2), then (x, y) is",["(7, 12)","(6, 3)","(3, 6)","(2, 1)"],3],
+[9,"Q_{1}, Q_{2}, Q_{3}, Q_{4} காற்பகுதிகள் எனில் Q_{2} ∩ Q_{3} என்பது","If Q_{1}, Q_{2}, Q_{3}, Q_{4} are the four quadrants, then Q_{2} ∩ Q_{3} is",["Q_{1} ∪ Q_{2}","Q_{2} ∪ Q_{3}",["வெற்றுக் கணம்","Null set"],["x-அச்சின் குறைப் பகுதி","Negative x-axis"]],3],
+[10,"(5, −1) க்கும் ஆதிப்புள்ளிக்கும் இடையே உள்ள தொலைவு","The distance of (5, −1) from the origin is",["√«24»","√«37»","√«26»","√«17»"],3],
+[11,"P(2,4), Q(5,7) ஐ இணைக்கும் கோட்டுத்துண்டை 2:1 என உட்புறமாகப் பிரிக்கும் புள்ளி","The point dividing P(2,4) and Q(5,7) internally in the ratio 2:1 is",["([[7|2]], [[11|2]])","(3, 5)","(4, 4)","(4, 6)"],4],
+[12,"A(−4,3), B(−2,4) இன் நடுப்புள்ளி P([[a|3]], [[b|2]]) எனில் (a, b)","The midpoint of A(−4,3) and B(−2,4) is P([[a|3]], [[b|2]]). Then (a, b) is",["(−9, 7)","(−3, [[7|2]])","(9, −7)","(3, −[[7|2]])"],1],
+[13,"P(2,7), R(−2,3) ஐ இணைக்கும் துண்டை Q(1,6) பிரிக்கும் விகிதம்","In what ratio does Q(1,6) divide the segment joining P(2,7) and R(−2,3)?",["1:2","2:1","1:3","3:1"],3],
+[14,"(−3,2) மையமுள்ள வட்டத்தின் விட்டத்தின் ஒரு முனை (3,4) எனில் மற்றொரு முனை","A circle has centre (−3,2). One end of a diameter is (3,4). The other end is",["(0, −3)","(0, 9)","(3, 0)","(−9, 0)"],4],
+[15,"A(a_{1},b_{1}), B(a_{2},b_{2}) ஐ இணைக்கும் துண்டை X-அச்சு பிரிக்கும் விகிதம்","In what ratio does the X-axis divide the segment joining A(a_{1},b_{1}) and B(a_{2},b_{2})?",["b_{1} : b_{2}","−b_{1} : b_{2}","a_{1} : a_{2}","−a_{1} : a_{2}"],2],
+[16,"(6,4), (1,−7) ஐ இணைக்கும் துண்டை X-அச்சு பிரிக்கும் விகிதம்","In what ratio does the X-axis divide the segment joining (6,4) and (1,−7)?",["2:3","3:4","4:7","4:3"],3],
+[17,"AB, BC, CA இன் நடுப்புள்ளிகள் (3,4), (1,1), (2,−3) எனில் A, B","The midpoints of AB, BC, CA are (3,4), (1,1), (2,−3). A and B are",["(3,2), (2,4)","(4,0), (2,8)","(3,4), (2,0)","(4,3), (2,4)"],2],
+[18,"(−a,2b), (−3a,−4b) இன் நடுப்புள்ளி","The midpoint of (−a,2b) and (−3a,−4b) is",["(2a, 3b)","(−2a, −b)","(2a, b)","(−2a, −3b)"],2],
+[19,"(−5,1), (2,3) ஐ இணைக்கும் கோட்டை Y-அச்சு உட்புறமாகப் பிரிக்கும் விகிதம்","In what ratio does the Y-axis divide internally the segment joining (−5,1) and (2,3)?",["1:3","2:5","3:1","5:2"],4],
+[20,"(1,−2), (3,6), (x,10), (3,2) இணைகரத்தின் வரிசையான முனைகள் எனில் x","(1,−2), (3,6), (x,10), (3,2) are vertices of a parallelogram in order. Find x.",["6","5","4","3"],2]
+]);
+
+chapter("6.5","முக்கோணவியல்","Trigonometry",[
+[1,"sin 30° = x, cos 60° = y எனில் x² + y²","If sin 30° = x and cos 60° = y, then x² + y² is",["[[1|2]]","0","sin 90°","cos 90°"],1],
+[2,"tan θ = cot 37° எனில் θ","If tan θ = cot 37°, then θ is",["37°","53°","90°","1°"],2],
+[3,"tan 72° tan 18° இன் மதிப்பு","The value of tan 72° tan 18° is",["0","1","18°","72°"],2],
+[4,"[[2 tan 30°|1 − tan² 30°]] இன் மதிப்பு","The value of [[2 tan 30°|1 − tan² 30°]] is",["cos 60°","sin 60°","tan 60°","sin 30°"],3],
+[5,"2 sin 2θ = √«3» எனில் θ","If 2 sin 2θ = √«3», then θ is",["90°","30°","45°","60°"],2],
+[6,"3 sin 70° sec 20° + 2 sin 49° sec 41° இன் மதிப்பு (PDF இல் sec 51° என்பது அச்சுப்பிழை)","The value of 3 sin 70° sec 20° + 2 sin 49° sec 41° is (the PDF misprints sec 41° as sec 51°)",["2","3","5","6"],3],
+[7,"[[1 − tan² 45°|1 + tan² 45°]] இன் மதிப்பு","The value of [[1 − tan² 45°|1 + tan² 45°]] is",["2","1","0","[[1|2]]"],3],
+[8,"cosec(70°+θ) − sec(20°−θ) + tan(65°+θ) − cot(25°−θ) இன் மதிப்பு","The value of cosec(70°+θ) − sec(20°−θ) + tan(65°+θ) − cot(25°−θ) is",["0","1","2","3"],1],
+[9,"tan 1° tan 2° tan 3° … tan 89° இன் மதிப்பு","The value of tan 1° tan 2° tan 3° … tan 89° is",["0","1","2","[[√«3»|2]]"],2],
+[10,"sin α = [[1|2]], cos β = [[1|2]] எனில் α + β","If sin α = [[1|2]] and cos β = [[1|2]], then α + β is",["0°","90°","30°","60°"],2]
+]);
+
+chapter("7.4","அளவியல்","Mensuration",[
+[1,"15, 20, 25 செமீ பக்கங்களுள்ள முக்கோணத்தின் அரைச்சுற்றளவு","The semi-perimeter of a triangle with sides 15, 20, 25 cm is",["60 cm","45 cm","30 cm","15 cm"],3],
+[2,"பக்கங்கள் 3, 4, 5 செமீ உள்ள முக்கோணத்தின் பரப்பளவு","The area of a triangle with sides 3, 4, 5 cm is",["3 cm²","6 cm²","9 cm²","12 cm²"],2],
+[3,"சமபக்க முக்கோணத்தின் சுற்றளவு 30 செமீ எனில் பரப்பளவு","An equilateral triangle has perimeter 30 cm. Its area is",["10√«3» cm²","12√«3» cm²","15√«3» cm²","25√«3» cm²"],4],
+[4,"பக்கம் 12 செமீ உள்ள கனச்சதுரத்தின் பக்கப்பரப்பு","The lateral surface area of a cube of side 12 cm is",["144 cm²","196 cm²","576 cm²","664 cm²"],3],
+[5,"கனச்சதுரத்தின் பக்கப்பரப்பு 600 செமீ² எனில் மொத்தப்பரப்பு","A cube has lateral surface area 600 cm². Its total surface area is",["150 cm²","400 cm²","900 cm²","1350 cm²"],3],
+[6,"10×6×5 செமீ கனச்செவ்வகப் பெட்டியின் மொத்தப்பரப்பு","The total surface area of a 10×6×5 cm cuboid is",["280 cm²","300 cm²","360 cm²","600 cm²"],1],
+[7,"இரு கனச்சதுரங்களின் பக்க விகிதம் 2:3 எனில் புறப்பரப்புகளின் விகிதம்","The sides of two cubes are in the ratio 2:3. The ratio of their surface areas is",["4:6","4:9","6:9","16:36"],2],
+[8,"கனச்செவ்வகத்தின் கன அளவு 660 செமீ³, அடிப்பரப்பு 33 செமீ² எனில் உயரம்","A cuboid has volume 660 cm³ and base area 33 cm². Its height is",["10 cm","12 cm","20 cm","22 cm"],3],
+[9,"10×5×1.5 மீ நீர்த்தொட்டியின் கொள்ளளவு","The capacity of a 10×5×1.5 m water tank is",["75 L","750 L","7500 L","75000 L"],4],
+[10,"5×3×2 மீ சுவர் எழுப்ப 50×30×20 செமீ செங்கற்கள் எத்தனை தேவை?","How many 50×30×20 cm bricks are needed to build a 5×3×2 m wall?",["1000","2000","3000","5000"],1]
+]);
+
+chapter("8.4","புள்ளியியல்","Statistics",[
+[1,"ஒரு பிரிவின் மையப்புள்ளி m, மேல் எல்லை b எனில் கீழ் எல்லை","A class has midpoint m and upper limit b. Its lower limit is",["2m − b","2m + b","m − b","m − 2b"],1],
+[2,"7 மதிப்புகளின் சராசரி 81. ஒன்றை நீக்கினால் சராசரி 78 எனில் நீக்கிய மதிப்பு","The mean of 7 values is 81. When one is removed, the mean is 78. The removed value is",["101","100","99","98"],3],
+[3,"தரவில் அதிக முறை இடம்பெறும் மதிப்பு","The value that occurs most often in the data is the",[["நிகழ்வெண்","frequency"],["வீச்சு","range"],["முகடு","mode"],["இடைநிலை அளவு","median"]],3],
+[4,"சராசரி, இடைநிலை, முகடு ஒரே மதிப்பாக அமையும் தொகுதி","In which set are the mean, median and mode equal?",["2,2,2,4","1,3,3,3,5","1,1,2,5,6","1,1,2,1,5"],2],
+[5,"சராசரியிலிருந்து n உறுப்புகளின் விலக்கங்களின் கூடுதல்","The sum of deviations of all n items from the mean is",["0","n − 1","n","n + 1"],1],
+[6,"a,b,c,d,e இன் சராசரி 28. a,c,e இன் சராசரி 24 எனில் b,d இன் சராசரி","The mean of a,b,c,d,e is 28 and of a,c,e is 24. The mean of b and d is",["24","36","26","34"],4],
+[7,"x, x+2, x+4, x+6, x+8 இன் சராசரி 11 எனில் முதல் மூன்றின் சராசரி","The mean of x, x+2, x+4, x+6, x+8 is 11. The mean of the first three is",["9","11","13","15"],1],
+[8,"5, 9, x, 17, 21 இன் சராசரி 13 எனில் x","If the mean of 5, 9, x, 17, 21 is 13, then x =",["9","13","17","21"],2],
+[9,"முதல் 11 இயல் எண்களின் வர்க்கங்களின் சராசரி","The mean of the squares of the first 11 natural numbers is",["26","46","48","52"],2],
+[10,"சராசரி X̄. ஒவ்வொரு மதிப்பும் z ஆல் பெருக்கப்பட்டால் புதிய சராசரி","The mean is X̄. If every value is multiplied by z, the new mean is",["X̄ + z","X̄ − z","z X̄","X̄"],3]
+]);
+
+chapter("9.3","நிகழ்தகவு","Probability",[
+[1,"0 க்கும் 1 க்கும் இடைப்பட்ட எண்ணைக் கொண்டு உறுதியற்றவற்றை அளவிடுவது","Measuring uncertainty with a number between 0 and 1 is called",[["சமவாய்ப்பு மாறி","random variable"],["முயற்சி","trial"],["எளிய நிகழ்ச்சி","simple event"],["நிகழ்தகவு","probability"]],4],
+[2,"நிகழ்தகவு மதிப்பின் இடைவெளி","The range of probability values is",["−1, +1","0, 1","0, n","0, ∞"],2],
+[3,"ஒப்பீட்டு நிகழ்வெண் அடிப்படையிலான நிகழ்தகவு","Probability based on relative frequency is called",[["பட்டறி நிகழ்தகவு","empirical probability"],["தொன்மை நிகழ்தகவு","classical probability"],["(1), (2) இரண்டும்","both (1) and (2)"],["இரண்டும் அல்ல","neither"]],1],
+[4,"ஒரு நிகழ்ச்சியின் நிகழ்தகவு எவ்வாறு இருக்க முடியாது?","The probability of an event cannot be",[["பூச்சியத்திற்குச் சமம்","equal to zero"],["பூச்சியத்தை விடப் பெரியது","greater than zero"],["1 க்குச் சமம்","equal to 1"],["பூச்சியத்தை விடச் சிறியது","less than zero"]],4],
+[5,"அனைத்து விளைவுகளின் நிகழ்தகவுகளின் கூடுதல் எப்பொழுதும்","The sum of the probabilities of all possible outcomes is always",[["ஒன்று","one"],["பூச்சியம்","zero"],["முடிவிலி","infinity"],["ஒன்றை விடக் குறைவு","less than one"]],1],
+[6,"A′ என்பது A இன் நிரப்பு நிகழ்ச்சி எனில் P(A′)","If A′ is the complement of event A, then P(A′) is",["1","0","1 − A","1 − P(A)"],4],
+[7,"எது நிகழ்தகவாக இருக்க முடியாது?","Which cannot be a probability?",["0","0.5","1","−1"],4],
+[8,"ஒரு சோதனையின் குறிப்பிட்ட முடிவு","A particular result of an experiment is called",[["முயற்சி","a trial"],["எளிய நிகழ்ச்சி","a simple event"],["கூட்டு நிகழ்ச்சி","a compound event"],["விளைவு","an outcome"]],4],
+[9,"ஒன்று அல்லது மேற்பட்ட விளைவுகளின் தொகுப்பு","A collection of one or more outcomes is called",[["நிகழ்ச்சி","an event"],["விளைவு","an outcome"],["கூறுபுள்ளி","a sample point"],["எதுவுமில்லை","none of these"]],1],
+[10,"பகடை ____ இருக்கும்போது ஆறு முகங்களும் சமவாய்ப்புடையவை","The six faces of a die are equally likely when the die is",[["சிறியதாக","small"],["சீரானதாக","fair"],["ஆறு முகமுடையதாக","six-faced"],["வட்டமாக","round"]],2]
+]);
+
+/* ---------- figures ---------- */
+const L=(a,b,c,d,col="#4338ca",x="")=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="2" ${x}/>`;
+const C=(x,y,r,f="none")=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="#be185d" stroke-width="2"/>`;
+const P=p=>`<polygon points="${p}" fill="none" stroke="#4338ca" stroke-width="2"/>`;
+const T=list=>list.map(([x,y,s])=>`<text x="${x}" y="${y}" text-anchor="middle">${s}</text>`).join("");
+const S=(h,body,w=300)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="figure">${body}</svg>`;
+const FIG={
+venn2:()=>S(180,`<rect x="5" y="5" width="290" height="170" fill="none" stroke="#be185d"/>`+C(115,90,70)+C(185,90,70)+T([[60,25,"A"],[240,25,"B"],[283,22,"U"],[25,40,"50"],[278,45,"10"],[275,165,"65"],[80,65,"60"],[75,95,"85"],[85,125,"75"],[150,75,"30"],[150,110,"20"],[215,75,"90"],[220,125,"70"]])),
+lines:()=>S(110,L(10,20,60,90)+L(60,20,10,90,"#be185d")+L(85,75,135,25,"#be185d")+L(100,90,150,40)+L(165,90,220,20)+L(240,55,300,55)+L(270,15,270,95,"#be185d")+T([[35,108,"(1)"],[118,108,"(2)"],[192,108,"(3)"],[270,108,"(4)"]]),310),
+kite:()=>S(200,P("120,15 70,70 120,170 250,70")+T([[120,12,"A"],[55,74,"B"],[120,190,"C"],[265,74,"D"],[95,74,"108°"],[220,74,"42°"]])),
+square:()=>S(190,P("80,20 220,20 220,160 80,160")+L(80,20,220,160)+L(220,20,80,160)+T([[70,18,"D"],[230,18,"C"],[70,178,"A"],[230,178,"B"],[150,80,"O"]])),
+quad:()=>S(180,P("40,30 180,20 220,150 20,150")+L(20,150,180,20)+L(220,150,294,90)+T([[35,22,"A"],[184,14,"B"],[222,170,"C"],[18,170,"D"],[296,84,"E"],[58,48,"110°"],[142,38,"30°"],[40,125,"75°"],[195,143,"60°"],[227,128,"x°"]])),
+twotri:()=>S(150,P("40,20 10,120 125,120")+P("205,20 175,120 290,120")+L(19,68,31,72)+L(184,68,196,72)+T([[40,15,"C"],[8,138,"B"],[128,138,"A"],[205,15,"D"],[173,138,"E"],[292,138,"F"],[42,50,"60°"],[30,112,"70°"],[95,112,"50°"],[207,50,"60°"],[195,112,"70°"],[260,112,"50°"]])),
+central:()=>S(210,C(150,105,90)+L(150,15,78,159)+L(150,15,222,159)+L(78,159,150,105)+L(222,159,150,105)+T([[150,12,"C"],[66,170,"A"],[234,170,"B"],[150,98,"O"],[150,52,"40°"]])),
+chord:()=>S(210,C(140,105,90)+L(50,105,230,105)+L(194,33,194,177)+T([[38,110,"A"],[242,110,"B"],[140,122,"O"],[183,122,"E"],[200,28,"D"],[200,195,"C"]])),
+circles:()=>S(210,C(100,105,65)+C(165,105,90)+L(120,43,120,167,"#047857")+L(145,59,145,151,"#047857")+L(120,43,252,82,"#047857")+L(120,167,254,128,"#047857")+L(252,82,254,128,"#047857")+T([[118,35,"S"],[150,52,"R"],[150,170,"Q"],[116,187,"P"],[264,80,"V"],[266,134,"T"],[134,74,"100°"]])),
+cyclic:()=>S(220,C(140,110,90)+P("77,46 224,77 164,197 53,129")+L(224,77,285,90)+L(224,77,277,115)+T([[68,40,"D"],[228,68,"C"],[41,136,"A"],[166,215,"B"],[292,92,"E"],[284,127,"F"],[140,110,"O"],[90,68,"80°"],[163,180,"100°"],[267,96,"20°"]])),
+sag:()=>S(210,C(150,100,90)+L(74,148,226,148)+L(150,100,150,190)+L(150,100,74,148,"#4338ca",'stroke-dasharray="5 4"')+T([[150,93,"O"],[62,155,"P"],[238,155,"Q"],[161,143,"R"],[150,207,"S"],[100,116,"17 cm"]]))
+};
+/* 1.7 Q19: Z shaded, except the part inside both X and Y */
+FIG.venn3=()=>S(220,`<defs><clipPath id="inx"><circle cx="115" cy="80" r="65"/></clipPath><clipPath id="iny"><circle cx="185" cy="80" r="65"/></clipPath></defs><circle cx="150" cy="140" r="65" fill="#7dd3fc"/><g clip-path="url(#inx)"><g clip-path="url(#iny)"><circle cx="150" cy="140" r="65" fill="#fff"/></g></g>`+C(115,80,65)+C(185,80,65)+C(150,140,65)+T([[45,30,"X"],[255,30,"Y"],[222,195,"Z"]]));
+
+
+/* ---------- app ---------- */
+function fmt(s){
+  let p;
+  do{p=s;
+    s=s.replace(/\^\{([^{}]*)\}/g,"<sup>$1</sup>").replace(/_\{([^{}]*)\}/g,"<sub>$1</sub>")
+       .replace(/√«([^«»]*)»/g,'√<span class="rt">$1</span>').replace(/¯«([^«»]*)»/g,'<span class="ol">$1</span>')
+       .replace(/\[\[([^\[\]|]*)\|([^\[\]|]*)\]\]/g,'<span class="fr"><span>$1</span><span>$2</span></span>');
+  }while(p!==s);
+  return s.replace(/ < /g," &lt; ");
+}
+let lang="ta";
+try{const l=localStorage.getItem("m9lang");if(l==="en"||l==="ta")lang=l;}catch(e){}
+let view="home",mode="practice",sel=new Set(),shuffle=false;
+let set=[],i=0,PS=[],AN=[],t0=0,tick=null,resultInfo=null;
+const app=document.getElementById("app");
+const ui=(ta,en)=>lang==="ta"?ta:en;
+const tx=(ta,en)=>fmt(lang==="ta"?ta:en);
+const ot=o=>Array.isArray(o)?fmt(lang==="ta"?o[0]:o[1]):fmt(o);
+const totalQ=CH.reduce((a,c)=>a+c.q.length,0);
+const items=idx=>[...idx].sort((a,b)=>a-b).flatMap(k=>CH[k].q.map(q=>({c:CH[k],q})));
+
+function stopTimer(){if(tick){clearInterval(tick);tick=null;}}
+function fmtTime(s){const m=Math.floor(s/60),r=s%60;return String(m).padStart(2,"0")+":"+String(r).padStart(2,"0");}
+function rain(){
+  const e=["🎉","⭐","🌟","🎊","✨","🏆"];
+  for(let k=0;k<24;k++){
+    const s=document.createElement("div");s.className="rain";
+    s.textContent=e[k%e.length];s.style.left=Math.random()*100+"vw";
+    s.style.animationDelay=(Math.random()*1.5)+"s";
+    document.body.appendChild(s);setTimeout(()=>s.remove(),5500);
+  }
+}
+
+function chrome(){
+  document.querySelectorAll("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.l===lang));
+  document.getElementById("hdr").classList.toggle("mini",view!=="home");
+  document.getElementById("s1").textContent=ui("9 ஆம் வகுப்பு கணிதம்","Class 9 Mathematics");
+  document.getElementById("rib").textContent=ui("பயிற்சி & தேர்வு","Practice & Test");
+  document.getElementById("foot").textContent=ui("ஜவஹர் அரசு உயர்நிலைப்பள்ளி, திருநெல்வேலி நகரம்","Jawahar Government High School, Tirunelveli Town");
+  document.title=ui("9 ஆம் வகுப்பு கணிதம் | பயிற்சி & தேர்வு","Class 9 Maths | Practice & Test")+" | "+ui("ஜவஹர் அரசு உயர்நிலைப்பள்ளி","Jawahar Govt. High School");
+}
+function render(){
+  chrome();
+  if(view!=="exam")stopTimer();
+  ({home,chapters,practice,exam,result})[view]();
+}
+function go(v){view=v;render();scrollTo(0,0);}
+
+/* ---------- home ---------- */
+function home(){
+  app.innerHTML=`<div class="row" style="margin-top:14px">
+   <div class="stats"><span>📚 ${CH.length} ${ui("பாடங்கள்","Chapters")}</span><span>❓ ${totalQ} ${ui("வினாக்கள்","Questions")}</span><span>🎯 ${ui("ஒரு மதிப்பெண்","One Mark")}</span></div></div>
+   <div class="modes">
+    <button class="mode p" data-m="practice"><span class="ic">✏️</span><b>${ui("பயிற்சி முறை","Practice Mode")}</b><small>${ui("உடனடி விடை • மீண்டும் முயற்சி • தவறுகளிலிருந்து கற்றல்","Instant feedback • Try again • Learn from mistakes")}</small></button>
+    <button class="mode e" data-m="exam"><span class="ic">📝</span><b>${ui("தேர்வு முறை","Test Mode")}</b><small>${ui("நேரத்துடன் • இறுதியில் மதிப்பெண் • விடைத்திருத்தம்","Timed • Score at the end • Answer review")}</small></button>
+    <div class="mode t"><span class="ic">👩‍🏫</span><div class="nm">${ui("சு. ரதிதேவி,","S. Rathidevi,")}</div><b>${ui("பட்டதாரி ஆசிரியர்","Graduate Teacher")}</b><small>${ui("ஜவஹர் அரசு உயர்நிலைப்பள்ளி,<br>திருநெல்வேலி நகரம்","Jawahar Government High School,<br>Tirunelveli Town")}</small></div>
+   </div>`;
+  app.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{mode=b.dataset.m;shuffle=mode==="exam";sel=new Set();go("chapters");});
+}
+
+/* ---------- chapter selection ---------- */
+function chapters(){
+  const n=items(sel).length,ex=mode==="exam";
+  app.innerHTML=`<div class="card">
+   <div class="row" style="justify-content:space-between"><h2 class="t">${ex?"📝 "+ui("தேர்வு முறை","Test Mode"):"✏️ "+ui("பயிற்சி முறை","Practice Mode")}</h2><button id="back">⬅ ${ui("முகப்பு","Home")}</button></div>
+   <p class="hint">${ui("ஒன்று அல்லது அதற்கு மேற்பட்ட பாடங்களைத் தேர்ந்தெடுக்கவும்.","Select one or more chapters.")}</p>
+   <div class="chgrid">${CH.map((c,k)=>`<button class="chb ${sel.has(k)?"sel":""}" data-c="${k}"><span class="n">${k+1}</span><span>${ui(c.ta,c.en)}<small>${ui("பயிற்சி","Ex")} ${c.ex} · ${c.q.length} ${ui("வினாக்கள்","Qs")}</small></span><span class="tick">✔</span></button>`).join("")}</div>
+   <div class="row" style="margin-top:12px"><button id="all">${sel.size===CH.length?"☐ "+ui("எதையும் தேர்ந்தெடுக்காதே","Clear all"):"☑ "+ui("அனைத்தையும் தேர்ந்தெடு","Select all")} (${totalQ})</button>
+   <label><input type="checkbox" id="sh" ${shuffle?"checked":""}> 🔀 ${ui("வினாக்களைக் கலைக்க","Shuffle questions")}</label></div>
+   <div class="row" style="margin-top:8px"><button class="main" id="go" ${n?"":"disabled"} style="${n?"":"opacity:.5"}">${ex?"🚀 "+ui("தேர்வைத் தொடங்கு","Start Test"):"🚀 "+ui("பயிற்சியைத் தொடங்கு","Start Practice")} (${n})</button></div></div>`;
+  document.getElementById("back").onclick=()=>go("home");
+  document.getElementById("sh").onchange=e=>shuffle=e.target.checked;
+  app.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{const k=+b.dataset.c;sel.has(k)?sel.delete(k):sel.add(k);chapters();});
+  document.getElementById("all").onclick=()=>{sel=sel.size===CH.length?new Set():new Set(CH.map((_,k)=>k));chapters();};
+  document.getElementById("go").onclick=()=>{if(sel.size)start(items(sel));};
+}
+function start(list){
+  set=list.slice();
+  if(shuffle)for(let a=set.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[set[a],set[b]]=[set[b],set[a]];}
+  i=0;
+  PS=set.map(()=>({tries:[],solved:false,shown:false,first:false}));
+  AN=set.map(()=>null);
+  t0=Date.now();
+  go(mode==="exam"?"exam":"practice");
+}
+
+/* shared pieces */
+function qHead(){
+  const {c,q}=set[i],[num,ta,en,o,ans,fig]=q;
+  return `<div class="info"><span><span class="badge ${mode==="exam"?"e":"p"}">${mode==="exam"?ui("தேர்வு","Test"):ui("பயிற்சி","Practice")}</span> ${ui("பயிற்சி","Ex")} ${c.ex} · Q${num}</span><span>${i+1}/${set.length}</span></div>`;
+}
+function qBody(){
+  const [num,ta,en,o,ans,fig]=set[i].q;
+  return `<div class="q"><b>${tx(ta,en)}</b></div>${fig?FIG[fig]():""}`;
+}
+function palette(fn){
+  return `<details><summary>🔢 ${ui("வினா பட்டியல்","Question list")}</summary><div class="pal">${set.map((_,k)=>`<button class="${fn(k)} ${k===i?"cur":""}" data-j="${k}">${k+1}</button>`).join("")}</div></details>`;
+}
+function bindPal(){app.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{i=+b.dataset.j;render();scrollTo(0,0);});}
+
+/* ---------- practice ---------- */
+function practice(){
+  const [num,ta,en,o,ans]=set[i].q,st=PS[i],fin=st.solved||st.shown;
+  const score=PS.filter(p=>p.first).length;
+  let fb="";
+  if(st.solved)fb=`<div class="fb ok">✅ ${st.first?ui("சரியான விடை! அருமை!","Correct! Great job!"):ui("சரி! இப்போது சரியாகக் கண்டுபிடித்துவிட்டாய்.","Right! You got it this time.")}</div>`;
+  else if(st.shown)fb=`<div class="fb no">💡 ${ui("சரியான விடை","Correct answer")}: (${ans})</div>`;
+  else if(st.tries.length)fb=`<div class="fb no">❌ ${ui("தவறு. மீண்டும் முயற்சி செய்!","Not quite. Try again!")}</div>`;
+  else fb=`<div class="fb"></div>`;
+  app.innerHTML=`<div class="card">${qHead()}<div class="info"><span>⭐ ${ui("முதல் முயற்சியில் சரி","First-try correct")}: ${score}</span></div>
+   <div class="bar"><i style="width:${PS.filter(p=>p.solved||p.shown).length/set.length*100}%"></i></div>
+   ${qBody()}
+   ${o.map((v,k)=>`<button class="opt ${(st.solved||st.shown)&&k+1===ans?"right":st.tries.includes(k+1)?"wrong":""}" data-o="${k+1}" ${fin||st.tries.includes(k+1)?"disabled":""}>(${k+1}) ${ot(v)}</button>`).join("")}
+   <div aria-live="polite">${fb}</div>
+   <div class="row">
+     <button id="home">🏠 ${ui("முகப்பு","Home")}</button>
+     <button id="prev" ${i?"":"disabled"} style="${i?"":"opacity:.45"}">⬅ ${ui("முந்தையது","Previous")}</button>
+     ${fin?"":`<button id="show">💡 ${ui("விடையைக் காட்டு","Show answer")}</button>`}
+     <button class="main" id="next">${i+1<set.length?ui("அடுத்தது","Next"):ui("முடிவு","Finish")} ➜</button>
+   </div>
+   ${palette(k=>PS[k].first?"ok":PS[k].shown?"bad":PS[k].tries.length?"bad":PS[k].solved?"ok":"")}</div>`;
+  app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{
+    const v=+b.dataset.o;
+    if(v===ans){st.solved=true;if(!st.tries.length)st.first=true;}else st.tries.push(v);
+    render();
+  });
+  const sh=document.getElementById("show");if(sh)sh.onclick=()=>{st.shown=true;render();};
+  document.getElementById("home").onclick=()=>go("home");
+  document.getElementById("prev").onclick=()=>{if(i){i--;render();scrollTo(0,0);}};
+  document.getElementById("next").onclick=()=>{if(i+1>=set.length)finishPractice();else{i++;render();scrollTo(0,0);}};
+  bindPal();
+}
+function finishPractice(){
+  const sc=PS.filter(p=>p.first).length;
+  resultInfo={sc,total:set.length,time:Math.round((Date.now()-t0)/1000),wrong:set.filter((_,k)=>!PS[k].first),review:null};
+  go("result");
+}
+
+/* ---------- exam ---------- */
+function exam(){
+  const [num,ta,en,o]=set[i].q;
+  const answered=AN.filter(a=>a!==null).length;
+  app.innerHTML=`<div class="card">${qHead()}<div class="info"><span>✍ ${ui("விடையளித்தவை","Answered")}: ${answered}/${set.length}</span><span>⏱ <span class="timer" id="tm">00:00</span></span></div>
+   <div class="bar"><i style="width:${answered/set.length*100}%"></i></div>
+   ${qBody()}
+   ${o.map((v,k)=>`<button class="opt ${AN[i]===k+1?"sel":""}" data-o="${k+1}">(${k+1}) ${ot(v)}</button>`).join("")}
+   <div class="row" style="margin-top:6px">
+     <button id="home">🏠 ${ui("முகப்பு","Home")}</button>
+     <button id="prev" ${i?"":"disabled"} style="${i?"":"opacity:.45"}">⬅ ${ui("முந்தையது","Previous")}</button>
+     ${AN[i]!==null?`<button id="clr">✖ ${ui("விடையை அழி","Clear")}</button>`:""}
+     <button id="next" ${i+1<set.length?"":"disabled"} style="${i+1<set.length?"":"opacity:.45"}">${ui("அடுத்தது","Next")} ➜</button>
+     <button class="main" id="sub">✅ ${ui("தேர்வை முடி","Submit Test")}</button>
+   </div>
+   ${palette(k=>AN[k]!==null?"ans":"")}</div>`;
+  const upd=()=>{const e=document.getElementById("tm");if(e)e.textContent=fmtTime(Math.round((Date.now()-t0)/1000));};
+  upd();stopTimer();tick=setInterval(upd,1000);
+  app.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{AN[i]=+b.dataset.o;render();});
+  const c=document.getElementById("clr");if(c)c.onclick=()=>{AN[i]=null;render();};
+  document.getElementById("home").onclick=()=>{if(confirm(ui("தேர்வை விட்டு வெளியேறவா? உன் விடைகள் இழக்கப்படும்.","Leave the test? Your answers will be lost.")))go("home");};
+  document.getElementById("prev").onclick=()=>{if(i){i--;render();scrollTo(0,0);}};
+  document.getElementById("next").onclick=()=>{if(i+1<set.length){i++;render();scrollTo(0,0);}};
+  document.getElementById("sub").onclick=()=>{
+    const left=set.length-AN.filter(a=>a!==null).length;
+    if(left&&!confirm(ui(left+" வினாக்களுக்கு விடையளிக்கவில்லை. தேர்வை முடிக்கவா?",left+" question(s) unanswered. Submit the test?")))return;
+    finishExam();
+  };
+  bindPal();
+}
+function finishExam(){
+  stopTimer();
+  const sc=set.filter((s,k)=>AN[k]===s.q[4]).length;
+  resultInfo={sc,total:set.length,time:Math.round((Date.now()-t0)/1000),wrong:set.filter((s,k)=>AN[k]!==s.q[4]),review:true};
+  go("result");
+}
+
+/* ---------- result ---------- */
+function result(){
+  const {sc,total,time,wrong,review}=resultInfo,pc=Math.round(sc/total*100),ex=mode==="exam";
+  const msg=pc>=80?ui("மிகச் சிறப்பு! 🎉","Excellent! 🎉"):pc>=50?ui("நன்று! இன்னும் பயிற்சி செய்.","Good! Keep practising."):ui("மீண்டும் முயற்சி செய்! உன்னால் முடியும் 💪","Try again! You can do it 💪");
+  let rv="";
+  if(review){
+    rv=`<details open><summary>📋 ${ui("விடைத்திருத்தம்","Answer review")}</summary>`+set.map((s,k)=>{
+      const [num,ta,en,o,ans]=s.q,a=AN[k],okk=a===ans;
+      return `<div class="rev ${okk?"g":"b"}"><b>${k+1}. ${tx(ta,en)}</b><br>
+      ${okk?"✅":"❌"} ${ui("உன் விடை","Your answer")}: ${a===null?ui("விடையளிக்கவில்லை","Not answered"):"("+a+") "+ot(o[a-1])}${okk?"":`<br>✔ ${ui("சரியான விடை","Correct answer")}: (${ans}) ${ot(o[ans-1])}`}</div>`;
+    }).join("")+"</details>";
+  }else if(wrong.length){
+    rv=`<details><summary>📋 ${ui("மீண்டும் பார்க்க வேண்டியவை","To revisit")} (${wrong.length})</summary>`+wrong.map(s=>{
+      const [num,ta,en,o,ans]=s.q;
+      return `<div class="rev b"><b>${ui("பயிற்சி","Ex")} ${s.c.ex} · Q${num}. ${tx(ta,en)}</b><br>✔ ${ui("சரியான விடை","Correct answer")}: (${ans}) ${ot(o[ans-1])}</div>`;}).join("")+"</details>";
+  }
+  app.innerHTML=`<div class="card" style="text-align:center"><div class="badge ${ex?"e":"p"}">${ex?ui("தேர்வு முடிவு","Test Result"):ui("பயிற்சி முடிவு","Practice Result")}</div>
+   <p class="score">🏆 ${sc} / ${total}</p><h2 style="margin:0">${pc}%</h2>
+   <p>${msg}<br><small>⏱ ${fmtTime(time)}</small></p>
+   <div class="row">${wrong.length?`<button class="main" id="redo">✏️ ${ui("தவறானவற்றைப் பயிற்சி செய்","Practise the wrong ones")} (${wrong.length})</button>`:""}
+   <button id="again">🔁 ${ui("மீண்டும் தொடங்கு","Restart")}</button><button id="chs">📚 ${ui("பாடங்களைத் தேர்வு செய்","Choose chapters")}</button><button id="home">🏠 ${ui("முகப்பு","Home")}</button></div>
+   <div style="text-align:left;margin-top:12px">${rv}</div></div>`;
+  if(pc>=80)rain();
+  const r=document.getElementById("redo");if(r)r.onclick=()=>{mode="practice";start(wrong);};
+  document.getElementById("again").onclick=()=>start(items(sel));
+  document.getElementById("chs").onclick=()=>go("chapters");
+  document.getElementById("home").onclick=()=>go("home");
+}
+
+document.querySelectorAll("#langs button").forEach(b=>b.onclick=()=>{
+  lang=b.dataset.l;try{localStorage.setItem("m9lang",lang);}catch(e){}
+  render();
+});
+render();
+</script>
+
+</body></html>
